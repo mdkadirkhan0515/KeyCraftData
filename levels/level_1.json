@@ -1,93 +1,9 @@
 {
   "locale": "en-US",
   "paragraphs": [
-    "Build a complete Android project in Kotlin using Jetpack Compose for Landscape orientation, ready for GitHub Actions APK builds, with SQLite persistence, Android Local TTS, dynamic GitHub JSON loading, and passing unit/instrumentation tests (avoiding Robolectric `DefaultSdkProvider` failures).
-
-1. THEME & COLOR SYSTEM:
-- Primary Accent: Light Orange (হালকা কমলা, e.g., #FFA726 / #FFB74D).
-- Light Mode: White background (#FFFFFF), Black text (#000000), Black borders/strokes (#000000), Light Orange active/primary accents.
-- Dark Mode: Black background (#000000), White text (#FFFFFF), White borders/strokes (#FFFFFF), Light Orange active/primary accents.
-- System Mode: Follows system theme and applies the matching palette above.
-
-2. LANDSCAPE HOME / DYNAMIC LEVEL MAP (ZIG-ZAG VECTOR):
-- On first launch in Landscape, fetch `https://raw.githubusercontent.com/mdkadirkhan0515/KeyCraftData/main/manifest.json` (with SQLite cache so offline/repeat opens work immediately) and dynamically generate N levels (e.g., 10 levels or 100 levels—whatever `manifest.json` defines).
-- Render a horizontally scrollable (left-to-right / right-to-left) zig-zag/curved vector level map using Compose Canvas/Vector paths.
-- Each level node displays a Lock icon when locked; unlocking progresses as levels are completed (plus optional debug unlock toggle in debug builds).
-- Top/edge navigation on the map screen: LEFT side = Finger Icon (Vector Two Hands + US Keyboard Position Trainer), RIGHT side = Settings Icon (Theme & app configuration).
-- Clicking an unlocked level opens a wide rounded vector arrow/action card containing 3 square-rounded centered options: Eye (চোখ), Pencil (পেন্সিল), Sound (সাউন্ড), plus a progress percentage bar/line for that level.
-
-3. DATA LOADING FROM `manifest.json`:
-- Parse `manifest.json` into level metadata and fetch each level's referenced data file URL (`data_url` / `content_url`), caching raw JSON and parsed items in SQLite.
-- Required fields per level payload:
-  - Eye mode: `paragraphs` / `lines` / `sentences` (exact target text).
-  - Pencil mode: `paragraphs` / `lines` / `sentences` (note-to-keyboard target text).
-  - Sound (TTS) mode: `tts_items` / `dictation_lines` (fallback to `paragraphs` if absent), plus `locale` (`en-US` / `bn-BD`).
-
-4. SHARED PRACTICE DASHBOARD & 5m–60m CENTER-LOOP INDICATOR:
-- Used across Eye, Pencil, and Sound modes:
-  - Top-right: Progress indicator dashboard.
-  - Top-left: Compact session/status dashboard.
-  - Bottom: Visible minute markers `5m, 10m, 15m, 20m, 25m, 30m, 35m, 40m, 45m, 50m, 55m, 60m` (non-button visual timeline/strip, NOT bright/cluttered except the CURRENT active minute highlighted softly at the CENTER, rotating/looping continuously as elapsed time advances).
-
-5. THREE MODE BEHAVIORS:
-- EYE ICON (Live Paragraph): Shows target content cleanly; as user types, do NOT block on mistakes—matching characters in soft green, mismatches in soft red.
-- PENCIL ICON (Note-to-Keyboard): Shows target content so the user copies it to a notebook. Pressing OK (on-screen or keyboard Enter/OK) HIDES the target content. As the user types, show live soft-green for matches and soft-red for mismatches. Pressing OK at completion reveals the final summary (total correct count, total error count) and saves to SQLite.
-- SOUND ICON (Local Android TTS Dictation): Hides text on screen; speaks items using Android `TextToSpeech` (`en-US` / `bn-BD`). User types what they hear; live soft-green for correct, soft-red for wrong.
-
-6. FINGER ICON (ENHANCED VECTOR HANDS + US KEYBOARD, BN & EN):
-- Full-screen vector US keyboard + upgraded left/right hands (clearer anatomy, finger highlight rings, home-row anchors, Shift indicator, and Bangla/English position presets).
-- Interactive loop: highlight target key & finger -> user presses -> feedback -> advance -> store stats in SQLite.
-
-7. SETTINGS, KEYBOARD SHORTCUTS, SQLITE, TESTS & GITHUB ACTIONS:
-- Settings Icon: Theme (System, Dark, Light), TTS speech rate/voice locale, cache refresh/clear, debug/unlock options.
-- Support `Ctrl + U` (open/trigger active UX session) and `Ctrl + X` (close active UX back to map).
-- SQLite tables: `app_settings`, `levels_cache`, `level_progress`, `practice_history`, `position_progress`.
-- Include unit tests for `manifest.json` parsing, Eye/Pencil/Sound diffing, and SQLite repository (using in-memory/JVM-safe tests so `:app:testDebugUnitTest` passes cleanly), plus `.github/workflows/android-apk.yml` building `app-debug.apk`.
-"
+    "Technology is changing the way we learn, work, and communicate every single day. In 2026, smart voice assistants and Text-to-Speech systems can read articles, emails, and books in seconds—almost like a human narrator. However, clear punctuation still matters: commas create brief pauses, colons introduce examples, and question marks raise the tone. When you listen carefully, you can notice whether a voice handles acronyms like AI, API, or TTS smoothly, pronounces dates correctly, and keeps a steady rhythm without sounding robotic."
   ],
   "tts_items": [
-    "Build a complete Android project in Kotlin using Jetpack Compose for Landscape orientation, ready for GitHub Actions APK builds, with SQLite persistence, Android Local TTS, dynamic GitHub JSON loading, and passing unit/instrumentation tests (avoiding Robolectric `DefaultSdkProvider` failures).
-
-1. THEME & COLOR SYSTEM:
-- Primary Accent: Light Orange (হালকা কমলা, e.g., #FFA726 / #FFB74D).
-- Light Mode: White background (#FFFFFF), Black text (#000000), Black borders/strokes (#000000), Light Orange active/primary accents.
-- Dark Mode: Black background (#000000), White text (#FFFFFF), White borders/strokes (#FFFFFF), Light Orange active/primary accents.
-- System Mode: Follows system theme and applies the matching palette above.
-
-2. LANDSCAPE HOME / DYNAMIC LEVEL MAP (ZIG-ZAG VECTOR):
-- On first launch in Landscape, fetch `https://raw.githubusercontent.com/mdkadirkhan0515/KeyCraftData/main/manifest.json` (with SQLite cache so offline/repeat opens work immediately) and dynamically generate N levels (e.g., 10 levels or 100 levels—whatever `manifest.json` defines).
-- Render a horizontally scrollable (left-to-right / right-to-left) zig-zag/curved vector level map using Compose Canvas/Vector paths.
-- Each level node displays a Lock icon when locked; unlocking progresses as levels are completed (plus optional debug unlock toggle in debug builds).
-- Top/edge navigation on the map screen: LEFT side = Finger Icon (Vector Two Hands + US Keyboard Position Trainer), RIGHT side = Settings Icon (Theme & app configuration).
-- Clicking an unlocked level opens a wide rounded vector arrow/action card containing 3 square-rounded centered options: Eye (চোখ), Pencil (পেন্সিল), Sound (সাউন্ড), plus a progress percentage bar/line for that level.
-
-3. DATA LOADING FROM `manifest.json`:
-- Parse `manifest.json` into level metadata and fetch each level's referenced data file URL (`data_url` / `content_url`), caching raw JSON and parsed items in SQLite.
-- Required fields per level payload:
-  - Eye mode: `paragraphs` / `lines` / `sentences` (exact target text).
-  - Pencil mode: `paragraphs` / `lines` / `sentences` (note-to-keyboard target text).
-  - Sound (TTS) mode: `tts_items` / `dictation_lines` (fallback to `paragraphs` if absent), plus `locale` (`en-US` / `bn-BD`).
-
-4. SHARED PRACTICE DASHBOARD & 5m–60m CENTER-LOOP INDICATOR:
-- Used across Eye, Pencil, and Sound modes:
-  - Top-right: Progress indicator dashboard.
-  - Top-left: Compact session/status dashboard.
-  - Bottom: Visible minute markers `5m, 10m, 15m, 20m, 25m, 30m, 35m, 40m, 45m, 50m, 55m, 60m` (non-button visual timeline/strip, NOT bright/cluttered except the CURRENT active minute highlighted softly at the CENTER, rotating/looping continuously as elapsed time advances).
-
-5. THREE MODE BEHAVIORS:
-- EYE ICON (Live Paragraph): Shows target content cleanly; as user types, do NOT block on mistakes—matching characters in soft green, mismatches in soft red.
-- PENCIL ICON (Note-to-Keyboard): Shows target content so the user copies it to a notebook. Pressing OK (on-screen or keyboard Enter/OK) HIDES the target content. As the user types, show live soft-green for matches and soft-red for mismatches. Pressing OK at completion reveals the final summary (total correct count, total error count) and saves to SQLite.
-- SOUND ICON (Local Android TTS Dictation): Hides text on screen; speaks items using Android `TextToSpeech` (`en-US` / `bn-BD`). User types what they hear; live soft-green for correct, soft-red for wrong.
-
-6. FINGER ICON (ENHANCED VECTOR HANDS + US KEYBOARD, BN & EN):
-- Full-screen vector US keyboard + upgraded left/right hands (clearer anatomy, finger highlight rings, home-row anchors, Shift indicator, and Bangla/English position presets).
-- Interactive loop: highlight target key & finger -> user presses -> feedback -> advance -> store stats in SQLite.
-
-7. SETTINGS, KEYBOARD SHORTCUTS, SQLITE, TESTS & GITHUB ACTIONS:
-- Settings Icon: Theme (System, Dark, Light), TTS speech rate/voice locale, cache refresh/clear, debug/unlock options.
-- Support `Ctrl + U` (open/trigger active UX session) and `Ctrl + X` (close active UX back to map).
-- SQLite tables: `app_settings`, `levels_cache`, `level_progress`, `practice_history`, `position_progress`.
-- Include unit tests for `manifest.json` parsing, Eye/Pencil/Sound diffing, and SQLite repository (using in-memory/JVM-safe tests so `:app:testDebugUnitTest` passes cleanly), plus `.github/workflows/android-apk.yml` building `app-debug.apk`.
-"
+    "Technology is changing the way we learn, work, and communicate every single day. In 2026, smart voice assistants and Text-to-Speech systems can read articles, emails, and books in seconds—almost like a human narrator. However, clear punctuation still matters: commas create brief pauses, colons introduce examples, and question marks raise the tone. When you listen carefully, you can notice whether a voice handles acronyms like AI, API, or TTS smoothly, pronounces dates correctly, and keeps a steady rhythm without sounding robotic."
   ]
 }
