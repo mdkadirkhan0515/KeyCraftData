@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "id": "level_4",
+  "level_number": 4,
+  "title": "Mastery & Blind Flow",
+  "locale": "en-US",
+  "difficulty": "ADVANCED",
+  "eye": {
+    "mode_level": 4,
+    "paragraphs": [
+      {
+        "id": "eye_l4_p1",
+        "text": "True fluency appears when your eyes read ahead by two words, your fingers trust every zone instinctively, and your mind stays quiet even at fifty words per minute."
+      },
+      {
+        "id": "eye_l4_p2",
+        "text": "Consistency beats intensity: ten calm minutes every morning outpace an exhausting weekend marathon."
+      }
+    ]
+  },
+  "pencil": {
+    "mode_level": 4,
+    "paragraphs": [
+      {
+        "id": "pencil_l4_p1",
+        "text": "Summary: Steady breathing, balanced shoulders, and clean finger arcs turn deliberate practice into effortless communication."
+      }
+    ],
+    "verification": {
+      "ignore_case": false,
+      "ignore_extra_spaces": true,
+      "show_inline_errors": true
+    }
+  },
+  "sound": {
+    "mode_level": 4,
+    "tts_mode": "WORD_LETTER_WORD",
+    "speech_rate": 1.15,
+    "word_pause_ms": 420,
+    "letter_pause_ms": 250,
+    "items": [
+      {
+        "id": "w_accuracy",
+        "word": "accuracy",
+        "pronunciation": "ak-yoo-ruh-see",
+        "letters": [
+          { "character": "a", "letter_name": "A", "letter_sound": "aaa" },
+          { "character": "c", "letter_name": "C", "letter_sound": "kuh" },
+          { "character": "c", "letter_name": "C", "letter_sound": "kuh" },
+          { "character": "u", "letter_name": "U", "letter_sound": "yoo" },
+          { "character": "r", "letter_name": "R", "letter_sound": "rrr" },
+          { "character": "a", "letter_name": "A", "letter_sound": "uh" },
+          { "character": "c", "letter_name": "C", "letter_sound": "sss" },
+          { "character": "y", "letter_name": "Y", "letter_sound": "ee" }
+        ]
+      },
+      {
+        "id": "w_fluency",
+        "word": "fluency",
+        "pronunciation": "floo-en-see",
+        "letters": [
+          { "character": "f", "letter_name": "F", "letter_sound": "fff" },
+          { "character": "l", "letter_name": "L", "letter_sound": "lll" },
+          { "character": "u", "letter_name": "U", "letter_sound": "oo" },
+          { "character": "e", "letter_name": "E", "letter_sound": "eh" },
+          { "character": "n", "letter_name": "N", "letter_sound": "nnn" },
+          { "character": "c", "letter_name": "C", "letter_sound": "sss" },
+          { "character": "y", "letter_name": "Y", "letter_sound": "ee" }
+        ]
+      },
+      {
+        "id": "w_cadence",
+        "word": "cadence",
+        "pronunciation": "kay-dense",
+        "letters": [
+          { "character": "c", "letter_name": "C", "letter_sound": "kuh" },
+          { "character": "a", "letter_name": "A", "letter_sound": "ay" },
+          { "character": "d", "letter_name": "D", "letter_sound": "duh" },
+          { "character": "e", "letter_name": "E", "letter_sound": "eh" },
+          { "character": "n", "letter_name": "N", "letter_sound": "nnn" },
+          { "character": "c", "letter_name": "C", "letter_sound": "sss" },
+          { "character": "e", "letter_name": "E", "letter_sound": "eh" }
+        ]
+      }
+    ]
+  },
+  "finger": {
+    "mode_level": 4,
+    "training_mode": "THREE_ROW",
+    "row_sequence": ["HOME", "TOP", "BOTTOM"],
+    "show_hands": true,
+    "show_finger_highlight": true,
+    "shortcuts": ["Ctrl+C", "Ctrl+X", "Ctrl+V", "Ctrl+Z", "Ctrl+A"]
+  }
+}
