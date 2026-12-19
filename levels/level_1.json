@@ -1,9 +1,96 @@
 {
+  "schema_version": 2,
+  "id": "level_1",
+  "level_number": 1,
+  "title": "Home Row Calm",
   "locale": "en-US",
-  "paragraphs": [
-    "Technology is changing the way we learn, work, and communicate every single day. In 2026, smart voice assistants and Text-to-Speech systems can read articles, emails, and books in seconds—almost like a human narrator. However, clear punctuation still matters: commas create brief pauses, colons introduce examples, and question marks raise the tone. When you listen carefully, you can notice whether a voice handles acronyms like AI, API, or TTS smoothly, pronounces dates correctly, and keeps a steady rhythm without sounding robotic."
-  ],
-  "tts_items": [
-    "Technology is changing the way we learn, work, and communicate every single day. In 2026, smart voice assistants and Text-to-Speech systems can read articles, emails, and books in seconds—almost like a human narrator. However, clear punctuation still matters: commas create brief pauses, colons introduce examples, and question marks raise the tone. When you listen carefully, you can notice whether a voice handles acronyms like AI, API, or TTS smoothly, pronounces dates correctly, and keeps a steady rhythm without sounding robotic."
-  ]
+  "difficulty": "BEGINNER",
+  "eye": {
+    "mode_level": 1,
+    "paragraphs": [
+      {
+        "id": "eye_l1_p1",
+        "text": "Quiet fingers rest gently on the home row before moving smoothly across each simple word."
+      },
+      {
+        "id": "eye_l1_p2",
+        "text": "Keep your wrists level, breathe slowly, and let accuracy lead your pace every single day."
+      }
+    ]
+  },
+  "pencil": {
+    "mode_level": 1,
+    "paragraphs": [
+      {
+        "id": "pencil_l1_p1",
+        "text": "Calm hands build fast typing. Rest on the home row and strike each key with care."
+      }
+    ],
+    "verification": {
+      "ignore_case": false,
+      "ignore_extra_spaces": true,
+      "show_inline_errors": true
+    }
+  },
+  "sound": {
+    "mode_level": 1,
+    "tts_mode": "WORD_LETTER_WORD",
+    "speech_rate": 0.85,
+    "word_pause_ms": 650,
+    "letter_pause_ms": 380,
+    "items": [
+      {
+        "id": "w_calm",
+        "word": "calm",
+        "pronunciation": "kahm",
+        "letters": [
+          { "character": "c", "letter_name": "C", "letter_sound": "kuh" },
+          { "character": "a", "letter_name": "A", "letter_sound": "ah" },
+          { "character": "l", "letter_name": "L", "letter_sound": "lll" },
+          { "character": "m", "letter_name": "M", "letter_sound": "mmm" }
+        ]
+      },
+      {
+        "id": "w_hand",
+        "word": "hand",
+        "pronunciation": "hand",
+        "letters": [
+          { "character": "h", "letter_name": "H", "letter_sound": "huh" },
+          { "character": "a", "letter_name": "A", "letter_sound": "aaa" },
+          { "character": "n", "letter_name": "N", "letter_sound": "nnn" },
+          { "character": "d", "letter_name": "D", "letter_sound": "duh" }
+        ]
+      },
+      {
+        "id": "w_fast",
+        "word": "fast",
+        "pronunciation": "fast",
+        "letters": [
+          { "character": "f", "letter_name": "F", "letter_sound": "fff" },
+          { "character": "a", "letter_name": "A", "letter_sound": "aaa" },
+          { "character": "s", "letter_name": "S", "letter_sound": "sss" },
+          { "character": "t", "letter_name": "T", "letter_sound": "tuh" }
+        ]
+      },
+      {
+        "id": "w_step",
+        "word": "step",
+        "pronunciation": "step",
+        "letters": [
+          { "character": "s", "letter_name": "S", "letter_sound": "sss" },
+          { "character": "t", "letter_name": "T", "letter_sound": "tuh" },
+          { "character": "e", "letter_name": "E", "letter_sound": "eh" },
+          { "character": "p", "letter_name": "P", "letter_sound": "puh" }
+        ]
+      }
+    ]
+  },
+  "finger": {
+    "mode_level": 1,
+    "training_mode": "SINGLE_ROW",
+    "row_sequence": ["HOME", "TOP", "BOTTOM"],
+    "show_hands": true,
+    "show_finger_highlight": true,
+    "shortcuts": []
+  }
 }
