@@ -1,1 +1,20 @@
 
+{
+  "default_locale": "en-US",
+  "levels": [
+    {
+      "id": "level_1",
+      "level_number": 1,
+      "title": "Home Row",
+      "data_url": "levels/level_1.json",
+      "locale": "en-US"
+    },
+    {
+      "id": "level_2",
+      "level_number": 2,
+      "title": "বাংলা হোম রো",
+      "data_url": "levels/level_2.json",
+      "locale": "bn-BD"
+    }
+  ]
+}
