@@ -1,0 +1,102 @@
+{
+  "id": "level_3",
+  "title": "Precision & Shortcuts",
+  "items": {
+    "eye_paragraph": "Precision grows when you balance all three letter rows alongside crisp punctuation and capitalization. Reach downward cleanly to Z, X, C, V, B, N, and M without dragging your wrists away from home base. Accurate shortcut recall then turns routine editing into swift, effortless motion.",
+    "eye_lines": [
+      "Capitalize proper nouns cleanly using the opposite Shift key.",
+      "Comma, period, and slash anchor natural breaks in every sentence.",
+      "Combine copy, paste, and undo shortcuts without looking downward.",
+      "Deliberate precision removes the need for frantic correction loops."
+    ],
+    "eye_words_short": [
+      "zinc", "zone", "zoom", "vest", "vine", "verb", "cave", "calm",
+      "mint", "menu", "move", "next", "note", "name", "bold", "bind",
+      "exit", "exam", "copy", "clip", "save", "undo", "redo", "find"
+    ],
+    "eye_words_long": [
+      "precision", "shortcut", "keyboard", "movement", "document", "sentence", "paragraph", "accuracy",
+      "practice", "balanced", "function", "sequence", "boundary", "command", "control", "clipboard",
+      "navigator", "selection", "character", "bracket", "terminal", "workflow", "position", "constant",
+      "feedback", "discipline", "patience", "coverage", "complete", "exchange", "modifier", "emphasis"
+    ],
+    "sound_words": [
+      "precision", "shortcut", "document", "sentence", "command", "control", "clipboard", "bracket",
+      "terminal", "workflow", "accuracy", "function", "sequence", "selection", "modifier", "balance",
+      "position", "feedback", "discipline", "exchange", "symbol", "version", "format", "verify"
+    ],
+    "sound_sentences": [
+      "Use the opposite pinky whenever you hold the Shift key.",
+      "Keep downward reaches brief so your anchor fingers stay ready.",
+      "Practice copying and pasting with calm deliberate shortcut recall.",
+      "Verify each line cleanly before accelerating your typing pace.",
+      "Clear punctuation makes technical messages effortless to read.",
+      "Combine Ctrl and S frequently to safeguard your written work.",
+      "Notice how undo saves time whenever a slip occurs unexpectedly.",
+      "Avoid glancing at the bottom row while reaching for commas.",
+      "Smooth wrist alignment prevents strain during marathon editing.",
+      "Sharp accuracy under mild time pressure marks true progress.",
+      "Short focused intervals help preserve concentration across drills.",
+      "Treat every error as useful feedback rather than frustration."
+    ],
+    "sound_paragraph": "Precision transforms raw typing familiarity into reliable craft. By coordinating Shift modifiers, bottom-row consonants, punctuation marks, and core computer shortcuts, you eliminate dozens of tiny hesitations that slow everyday writing and study tasks.",
+    "sound_paragraphs": [
+      "Many people type fast on simple lowercase words yet pause whenever commas, colons, or capital letters appear. Dedicated precision sessions train those high-value keys until they feel effortless.",
+      "Keyboard shortcuts work just like typing chords. Anchor your left pinky lightly on Control, tap the partner key cleanly, and release both together in one smooth movement.",
+      "When reviewing longer documents, alternate between steady reading and concise note editing. Clean control beats rushed guesswork every single time."
+    ],
+    "pencil_paragraph": "Real precision shows up in the small details: crisp capitalization, balanced punctuation, and calm shortcut transitions. When your fingers hit every symbol accurately on the first attempt, your thoughts stay unbroken from beginning to end.",
+    "pencil_paragraphs": [
+      "Always pair a right-hand capital letter with the left Shift key, and a left-hand capital letter with the right Shift key. That mirrored habit keeps your hands ergonomic and balanced.",
+      "Bottom-row reaches require a gentle curl rather than a sideways wrist twist. Practice sliding only the active finger down while neighboring keys stay grounded.",
+      "Memorizing essential editing shortcuts frees your eyes from chasing toolbar buttons across wide screens."
+    ],
+    "pencil_book": {
+      "title": "Craft of Clean Editing",
+      "paragraphs": [
+        "Every polished page passes through cycles of writing and careful revision. Mastering selection, copy, cut, paste, and undo shortcuts turns editing into a fluid conversation with the screen.",
+        "Accuracy matters most on numbers, symbols, and punctuation. A single misplaced period or bracket changes the meaning of an entire instruction.",
+        "Pause for half a second at difficult symbols, land them cleanly, and resume your easy flow immediately afterward."
+      ]
+    },
+    "pencil_books": [
+      {
+        "title": "Shortcut Discipline",
+        "paragraphs": [
+          "Every shortcut you automate saves dozens of interruptions each hour. Start with the classic editing pairs until they require zero conscious thought.",
+          "Press modifiers deliberately without slamming the corner keys."
+        ]
+      },
+      {
+        "title": "Punctuation Clarity",
+        "paragraphs": [
+          "Commas invite breath, periods close ideas cleanly, and question marks tilt curiosity forward. Good typists treat punctuation as part of the sentence's music.",
+          "Keep your right pinky nimble on the outer punctuation cluster."
+        ]
+      }
+    ],
+    "finger_row_patterns": {
+      "home_row": ["aS dF jK l;", "Fjdk Slao", "Ghfj Dks;", "Asdf; Jklg"],
+      "top_row": ["QwEr TyUi Op", "ReWq PoIu", "RtYu IoP[]", "TyUi OpQr"],
+      "bottom_row": ["ZxCv BnM,./", "VcxZ /.,M", "NmBv CxZ,", "B,N. M/Zx"]
+    },
+    "finger_full_keyboard": [
+      "!@#$%^&*()_+",
+      "QWERTYUIOP{}",
+      "ASDFGHJKL:\"",
+      "ZXCVBNM<>?"
+    ],
+    "finger_windows_common": [
+      "Ctrl+A", "Ctrl+C", "Ctrl+X", "Ctrl+V", "Ctrl+Z",
+      "Ctrl+Y", "Ctrl+S", "Ctrl+F", "Ctrl+Shift+T", "Alt+Tab"
+    ],
+    "finger_developer_patterns": [
+      "git commit -m \"init\"",
+      "docker compose up -d",
+      "SELECT id, name FROM users;",
+      "const res = await fetch(url);",
+      "data class Item(val id: Int)",
+      "try { load() } catch (e: Exception) {}"
+    ]
+  }
+}
