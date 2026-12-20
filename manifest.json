@@ -1,236 +1,31 @@
 {
-  "schema_version": 2,
-  "app": "KeyCraft",
-  "version": "3.0.0",
-  "language": "en-US",
-  "locale": "en-US",
-  "supported_locales": [
-    "en-US",
-    "en-GB"
-  ],
-  "default_tts_locale": "en-US",
-  "base_raw_url": "https://raw.githubusercontent.com/mdkadirkhan0515/KeyCraftData/main/",
+  "version": 2,
+  "app": "keycraft",
+  "actions": ["eye", "sound", "pencil", "finger"],
   "levels": [
     {
       "id": "level_1",
-      "level_number": 1,
       "order": 1,
       "title": "Home Row Calm",
-      "subtitle": "Foundations · Gentle Pace",
-      "difficulty": "BEGINNER",
-      "locale": "en-US",
-      "target_wpm": 18,
-      "target_accuracy": 92,
-      "unlock_rule": {
-        "type": "ALWAYS_OPEN"
-      },
-      "map": {
-        "region": "Village Meadow",
-        "segment": 1
-      },
-      "mode_config": {
-        "eye": true,
-        "pencil": true,
-        "sound": true,
-        "finger": true
-      },
-      "data_url": "levels/level_1.json"
+      "path": "lessons/level_1.json"
     },
     {
       "id": "level_2",
-      "level_number": 2,
       "order": 2,
       "title": "Top Row & Rhythm",
-      "subtitle": "Elementary · Steady Flow",
-      "difficulty": "ELEMENTARY",
-      "locale": "en-US",
-      "target_wpm": 26,
-      "target_accuracy": 94,
-      "unlock_rule": {
-        "type": "LEVEL_COMPLETED",
-        "requires_level_id": "level_1"
-      },
-      "map": {
-        "region": "Hillside Road",
-        "segment": 2
-      },
-      "mode_config": {
-        "eye": true,
-        "pencil": true,
-        "sound": true,
-        "finger": true
-      },
-      "data_url": "levels/level_2.json"
+      "path": "lessons/level_2.json"
     },
     {
       "id": "level_3",
-      "level_number": 3,
       "order": 3,
       "title": "Precision & Shortcuts",
-      "subtitle": "Intermediate · Structured Speed",
-      "difficulty": "INTERMEDIATE",
-      "locale": "en-GB",
-      "target_wpm": 36,
-      "target_accuracy": 96,
-      "unlock_rule": {
-        "type": "LEVEL_COMPLETED",
-        "requires_level_id": "level_2"
-      },
-      "map": {
-        "region": "Harbor Bridge",
-        "segment": 3
-      },
-      "mode_config": {
-        "eye": true,
-        "pencil": true,
-        "sound": true,
-        "finger": true
-      },
-      "data_url": "levels/level_3.json"
+      "path": "lessons/level_3.json"
     },
     {
       "id": "level_4",
-      "level_number": 4,
       "order": 4,
       "title": "Mastery & Blind Flow",
-      "subtitle": "Advanced · Pro Keyboarding",
-      "difficulty": "ADVANCED",
-      "locale": "en-US",
-      "target_wpm": 48,
-      "target_accuracy": 98,
-      "unlock_rule": {
-        "type": "LEVEL_COMPLETED",
-        "requires_level_id": "level_3"
-      },
-      "map": {
-        "region": "City Skyline",
-        "segment": 4
-      },
-      "mode_config": {
-        "eye": true,
-        "pencil": true,
-        "sound": true,
-        "finger": true
-      },
-      "data_url": "levels/level_4.json"
+      "path": "lessons/level_4.json"
     }
-  ],
-  "modes": {
-    "eye": {
-      "label": "Eye",
-      "levels": [
-        {
-          "level": 1,
-          "title": "Static Paragraph",
-          "behavior": "Arrow Up/Down scroll with live Green/Red character diff",
-          "data_url": "levels/level_1.json"
-        },
-        {
-          "level": 2,
-          "title": "Line-by-Line Focus",
-          "behavior": "Single centered active line with live diff and auto-advance",
-          "data_url": "levels/level_2.json"
-        },
-        {
-          "level": 3,
-          "title": "Timed Moving Target",
-          "behavior": "Each target spawns at a distinct canvas position on a fixed timer",
-          "data_url": "levels/level_3.json"
-        },
-        {
-          "level": 4,
-          "title": "Dynamic Timed Target",
-          "behavior": "Active target hops across random canvas spots while countdown ticks",
-          "data_url": "levels/level_4.json"
-        }
-      ]
-    },
-    "finger": {
-      "label": "Finger",
-      "levels": [
-        {
-          "level": 1,
-          "title": "Visual US Guide",
-          "behavior": "3-row ANSI QWERTY with visible hands and live key highlight",
-          "data_url": "levels/level_1.json"
-        },
-        {
-          "level": 2,
-          "title": "Zone & Reach Map",
-          "behavior": "Finger-to-key reach zones across all three rows with hands",
-          "data_url": "levels/level_2.json"
-        },
-        {
-          "level": 3,
-          "title": "Shortcut Pairs",
-          "behavior": "Fullscreen Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+Z dashed ring drills",
-          "data_url": "levels/level_3.json"
-        },
-        {
-          "level": 4,
-          "title": "Pro Blind Chains",
-          "behavior": "Fullscreen blind keycaps with F/J homing dots only",
-          "data_url": "levels/level_4.json"
-        }
-      ]
-    },
-    "pencil": {
-      "label": "Pencil",
-      "levels": [
-        {
-          "level": 1,
-          "title": "Note to Keyboard",
-          "behavior": "Read note, press Ctrl+V to write blind, Ctrl+S to verify inline",
-          "data_url": "levels/level_1.json"
-        },
-        {
-          "level": 2,
-          "title": "Reserved Blank",
-          "behavior": "Reserved blank canvas for future drill design",
-          "data_url": "levels/level_2.json"
-        },
-        {
-          "level": 3,
-          "title": "Reserved Blank",
-          "behavior": "Reserved blank canvas for future drill design",
-          "data_url": "levels/level_3.json"
-        },
-        {
-          "level": 4,
-          "title": "Reserved Blank",
-          "behavior": "Reserved blank canvas for future drill design",
-          "data_url": "levels/level_4.json"
-        }
-      ]
-    },
-    "sound": {
-      "label": "Sound",
-      "levels": [
-        {
-          "level": 1,
-          "title": "Echo Spelling",
-          "behavior": "WORD_LETTER_WORD slow pace with separated letter name & sound",
-          "data_url": "levels/level_1.json"
-        },
-        {
-          "level": 2,
-          "title": "Chunked Listen",
-          "behavior": "Short word groups at calm 0.90x speech rate",
-          "data_url": "levels/level_2.json"
-        },
-        {
-          "level": 3,
-          "title": "Speed Drift",
-          "behavior": "Adaptive pace 0.95x to 1.15x with UK/US voice",
-          "data_url": "levels/level_3.json"
-        },
-        {
-          "level": 4,
-          "title": "Blind Recall",
-          "behavior": "Listen once and transcribe cleanly with minimal replay",
-          "data_url": "levels/level_4.json"
-        }
-      ]
-    }
-  }
+  ]
 }
