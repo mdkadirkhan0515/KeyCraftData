@@ -1,0 +1,109 @@
+{
+  "id": "level_4",
+  "title": "Mastery & Blind Flow",
+  "items": {
+    "eye_paragraph": "Blind flow is the quiet summit of touch typing. Rely exclusively on the tactile bumps beneath F and J, ignore the temptation to peek down, and let syntax, prose, and shortcuts pour directly from thought to screen. At this stage, calm awareness carries both speed and accuracy effortlessly.",
+    "eye_lines": [
+      "Close the visual gap by trusting only the F and J home bumps.",
+      "Dense code expressions test brackets, quotes, operators, and indentation.",
+      "Sustained concentration keeps error rates low even at rapid speeds.",
+      "Fluent typists think in complete clauses rather than isolated characters."
+    ],
+    "eye_words_short": [
+      "flow", "code", "sync", "loop", "byte", "node", "edge", "grid",
+      "hash", "json", "keys", "list", "null", "path", "port", "push",
+      "pull", "quit", "root", "rust", "sort", "swap", "task", "void"
+    ],
+    "eye_words_long": [
+      "architecture", "configuration", "synchronization", "implementation", "optimization", "documentation", "visualization", "authentication",
+      "serialization", "transformation", "recommendation", "infrastructure", "characteristic", "responsiveness", "maintainability", "instrumentation",
+      "abstraction", "composition", "concurrency", "persistence", "validation", "repository", "controller", "dependency",
+      "expression", "identifier", "collection", "navigation", "production", "monitoring", "deployment", "expressionism"
+    ],
+    "sound_words": [
+      "architecture", "configuration", "synchronization", "implementation", "optimization", "documentation", "validation", "repository",
+      "serialization", "persistence", "concurrency", "composition", "abstraction", "controller", "dependency", "identifier",
+      "navigation", "deployment", "monitoring", "production", "expression", "algorithm", "interface", "protocol"
+    ],
+    "sound_sentences": [
+      "Trust your fingertips completely without stealing a glance at the keyboard.",
+      "Long technical paragraphs reward calm breathing and steady forward focus.",
+      "Complex expressions demand clean accuracy on braces, colons, and semicolons.",
+      "Separate conscious thinking from automatic hand execution as you compose.",
+      "Maintain effortless posture even when the clock counts down rapidly.",
+      "Recover from any unexpected slip instantly without losing your momentum.",
+      "Mastery feels remarkably quiet compared with hurried beginner effort.",
+      "Chained keyboard shortcuts turn repetitive refactoring into swift gestures.",
+      "Balance high words per minute with consistently clean error-free accuracy.",
+      "Let auditory recall and touch memory reinforce one another during dictation.",
+      "Every fluent programmer types symbols cleanly without breaking logical flow.",
+      "Commit to brief daily calibration sessions to keep your reflexes sharp."
+    ],
+    "sound_paragraph": "True typing mastery blends silence, speed, and certainty. Whether you are drafting essays, listening to rapid dictation, or typing intricate code with nested brackets and operators, your hands operate as an invisible extension of thought, guided strictly by tactile home anchors.",
+    "sound_paragraphs": [
+      "When you stop looking down permanently, your posture straightens, your eyes rest steadily at screen height, and your brain shifts attention fully to meaning and clarity.",
+      "Blind symbol drills strengthen your outer pinky reaches. Brackets, quotes, hyphens, and operators cease to interrupt your creative momentum when practiced cleanly.",
+      "Measure mastery not by one lucky burst, but by steady repeatable accuracy across paragraphs, books, audio dictation, and developer expressions."
+    ],
+    "pencil_paragraph": "Mastery arrives when the keyboard disappears entirely from your awareness. You read an idea, hold its shape effortlessly in memory, and transcribe it cleanly with balanced rhythm, crisp punctuation, and zero visual dependence on printed keycaps.",
+    "pencil_paragraphs": [
+      "Blind typing frees working memory for higher thinking. Instead of decoding individual letters, you focus directly on structure, clarity, and persuasive prose.",
+      "During memory transcription, read once for meaning and once for exact punctuation. Accurate phrasing flows naturally when both rhythm and structure are clear.",
+      "Steady daily maintenance keeps blind reflexes effortless across different keyboards, laptops, and desktop mechanical layouts."
+    ],
+    "pencil_book": {
+      "title": "The Invisible Keyboard",
+      "paragraphs": [
+        "When an instrument is truly mastered, the player stops thinking about frets or keys and listens only to the music. Touch typing follows that exact transformation.",
+        "Blind flow begins with trusting two microscopic ridges beneath your index fingers. Those two anchors map every letter, digit, and symbol in three-dimensional space.",
+        "Return each week to slow, mindful lines. Even masters polish their fundamentals to preserve quiet precision under pressure."
+      ]
+    },
+    "pencil_books": [
+      {
+        "title": "Code Without Looking",
+        "paragraphs": [
+          "Software engineers spend hours weaving words with symbols. Blind mastery of braces, arrows, and quotes keeps complex mental models intact.",
+          "Clean keystrokes protect concentration during deep debugging sessions."
+        ]
+      },
+      {
+        "title": "Sustained Accuracy",
+        "paragraphs": [
+          "Speed built on haste collapses under pressure. Speed built on relaxed precision stays dependable hour after hour.",
+          "End every mastery session with one spotless paragraph."
+        ]
+      },
+      {
+        "title": "Flow State Habits",
+        "paragraphs": [
+          "Prepare a calm workspace, place your hands on home base, and start smoothly. Focus arrives quickly when your setup invites consistency.",
+          "Small disciplined habits compound into lifelong fluency."
+        ]
+      }
+    ],
+    "finger_row_patterns": {
+      "home_row": ["fjdk slao gh;'", "aj sk dl f; '", "asdfghjkl;'", ";lkjhgfdsa"],
+      "top_row": ["qwer uiop []\\", "tyuiop[] rtyu", "qwertyuiop[]\\", "\\][poiuytrewq"],
+      "bottom_row": ["zxcvbnm,./", "z/ x. c, vm bn", "b, n. m/ zxcv", "/.,mnbvcxz"]
+    },
+    "finger_full_keyboard": [
+      "`1234567890-=",
+      "qwertyuiop[]\\",
+      "asdfghjkl;'",
+      "zxcvbnm,./"
+    ],
+    "finger_windows_common": [
+      "Ctrl+A", "Ctrl+C", "Ctrl+X", "Ctrl+V", "Ctrl+Z",
+      "Ctrl+S", "Ctrl+Shift+Z", "Ctrl+Shift+S", "Ctrl+P", "Alt+Tab"
+    ],
+    "finger_developer_patterns": [
+      "fun main() { println(\"ok\") }",
+      "items.map { it.trim() }.filter { it.isNotEmpty() }",
+      "val map = mapOf<String, Int>(\"a\" to 1)",
+      "if (a != null && b >= 0) return a.length",
+      "Regex(\"^[a-z0-9_]+$\").matches(input)",
+      "withContext(Dispatchers.IO) { fetch(url) }"
+    ]
+  }
+}
