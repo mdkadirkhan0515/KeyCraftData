@@ -1,0 +1,102 @@
+{
+  "id": "level_1",
+  "title": "Home Row Calm",
+  "items": {
+    "eye_paragraph": "Rest your left fingers lightly on A, S, D, and F while your right fingers settle on J, K, L, and semicolon. Feel the tiny raised ridges under your index fingers so you never need to peek down. Steady breathing helps every tap land smoothly and quietly.",
+    "eye_lines": [
+      "Keep both wrists level above the edge of the desk.",
+      "Tap each home row key gently and return to anchor.",
+      "Accuracy builds quiet confidence before speed arrives.",
+      "Small daily practice sessions train lasting muscle memory."
+    ],
+    "eye_words_short": [
+      "ask", "sad", "lad", "dad", "had", "ash", "dash", "flag",
+      "glad", "half", "fall", "hall", "lass", "pass", "flask", "glass",
+      "shall", "slash", "adds", "lads", "jags", "fads", "lags", "sags"
+    ],
+    "eye_words_long": [
+      "alpha", "salad", "dallas", "flash", "jacks", "kalas", "halal", "gala",
+      "falls", "halls", "flask", "slash", "staff", "brass", "crass", "class",
+      "chalk", "stalk", "walks", "talks", "salsa", "koala", "kafka", "afghan",
+      "sahara", "alaska", "madam", "kayak", "label", "pedal", "medal", "metal"
+    ],
+    "sound_words": [
+      "calm", "desk", "hand", "fall", "glad", "half", "lamp", "mask",
+      "flag", "dash", "fast", "sand", "salt", "tall", "wall", "walk",
+      "talk", "soft", "safe", "home", "rest", "mark", "park", "dark"
+    ],
+    "sound_sentences": [
+      "Keep your hands relaxed on the home row.",
+      "Breathe slowly before starting the drill.",
+      "Feel the bumps under both index fingers.",
+      "Let your thumbs rest near the space bar.",
+      "Good posture keeps your shoulders loose.",
+      "Press each key with a light even touch.",
+      "Look forward at the screen instead of down.",
+      "Calm rhythm always beats rushed guessing.",
+      "Return each finger to its anchor position.",
+      "Every clean stroke strengthens your habit.",
+      "Take a short pause when tension appears.",
+      "End every session on an accurate line."
+    ],
+    "sound_paragraph": "Typing begins with calm awareness of the home row. Place your fingers gently on their anchor keys, keep your eyes up, and let rhythm guide every single tap. Over a few quiet days, your hands will remember each key without any hesitation.",
+    "sound_paragraphs": [
+      "Your desk setup shapes how smoothly you type. Keep your chair balanced, lower your shoulders, and leave a comfortable gap between your palms and the frame.",
+      "Begin each morning drill at an easy walking pace. Focus on landing cleanly on the right letter rather than racing ahead of your concentration.",
+      "When you miss a letter, simply reset your fingers on F and J. That tiny touch restores orientation faster than glancing down at the keyboard."
+    ],
+    "pencil_paragraph": "Quiet focus turns simple home row drills into dependable typing skill. Notice the weight of each tap, keep your eyes ahead on the line, and let accuracy lead every movement forward.",
+    "pencil_paragraphs": [
+      "The home row is your map to the entire keyboard. From those eight resting keys, every finger knows how far to reach and exactly where to return.",
+      "Soft taps save energy during long writing sessions. When you release each key swiftly, your hands stay nimble and relaxed from start to finish.",
+      "Consistency matters more than marathon practice. Ten mindful minutes every day will outperform a hurried hour once a week."
+    ],
+    "pencil_book": {
+      "title": "First Steps on the Keyboard",
+      "paragraphs": [
+        "Every skilled typist once searched slowly for a single letter. Patience turned hesitation into quiet speed, one home row session at a time.",
+        "Anchor your index fingers on F and J whenever your hands return from the mouse. Those subtle ridges act like tiny compass points.",
+        "Celebrate clean lines even when they feel slow. Smooth motion grows naturally once your mind trusts where each finger lives."
+      ]
+    },
+    "pencil_books": [
+      {
+        "title": "Quiet Hands",
+        "paragraphs": [
+          "Still shoulders allow swift wrists. Pause for a single breath before typing and let tension drift out of your arms.",
+          "Listen to the even cadence of your keystrokes. Balanced timing is the hidden secret behind effortless typing."
+        ]
+      },
+      {
+        "title": "Steady Anchors",
+        "paragraphs": [
+          "Home keys keep you grounded through long paragraphs. Every reach starts from rest and returns smoothly to rest.",
+          "Trust your fingers before your eyes verify the word. Real touch typing feels calm and automatic."
+        ]
+      }
+    ],
+    "finger_row_patterns": {
+      "home_row": ["asdf jkl;", "fdsa ;lkj", "fjdk slao", "ghfj dks;"],
+      "top_row": ["qwer uiop", "rewq poiu", "rtyu fghj", "eiwo qpru"],
+      "bottom_row": ["zxcv m,./", "vcxz /.,m", "vmbn c,x.", "z/x. c,vm"]
+    },
+    "finger_full_keyboard": [
+      "1234567890-=",
+      "qwertyuiop[]",
+      "asdfghjkl;'",
+      "zxcvbnm,./"
+    ],
+    "finger_windows_common": [
+      "Ctrl+C", "Ctrl+V", "Ctrl+X", "Ctrl+Z", "Ctrl+S",
+      "Ctrl+A", "Ctrl+F", "Ctrl+N", "Ctrl+P", "Alt+Tab"
+    ],
+    "finger_developer_patterns": [
+      "let count = 0;",
+      "const name = \"key\";",
+      "if (ok) { run(); }",
+      "return total + 1;",
+      "val list = listOf(1, 2);",
+      "print(\"hello\")"
+    ]
+  }
+}
