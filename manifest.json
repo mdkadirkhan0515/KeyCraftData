@@ -26,6 +26,102 @@
       "order": 4,
       "title": "Mastery & Blind Flow",
       "path": "lessons/level_4.json"
+    },
+    {
+      "id": "level_5",
+      "order": 5,
+      "title": "Bottom Row Balance",
+      "path": "lessons/level_5.json"
+    },
+    {
+      "id": "level_6",
+      "order": 6,
+      "title": "Full Alpha Stretch",
+      "path": "lessons/level_6.json"
+    },
+    {
+      "id": "level_7",
+      "order": 7,
+      "title": "Shift & Capital Control",
+      "path": "lessons/level_7.json"
+    },
+    {
+      "id": "level_8",
+      "order": 8,
+      "title": "Punctuation Pulse",
+      "path": "lessons/level_8.json"
+    },
+    {
+      "id": "level_9",
+      "order": 9,
+      "title": "Number Row Reach",
+      "path": "lessons/level_9.json"
+    },
+    {
+      "id": "level_10",
+      "order": 10,
+      "title": "Symbols & Brackets",
+      "path": "lessons/level_10.json"
+    },
+    {
+      "id": "level_11",
+      "order": 11,
+      "title": "Common Word Clusters",
+      "path": "lessons/level_11.json"
+    },
+    {
+      "id": "level_12",
+      "order": 12,
+      "title": "Sentence Cadence",
+      "path": "lessons/level_12.json"
+    },
+    {
+      "id": "level_13",
+      "order": 13,
+      "title": "Paragraph Endurance",
+      "path": "lessons/level_13.json"
+    },
+    {
+      "id": "level_14",
+      "order": 14,
+      "title": "Desktop Workflow Keys",
+      "path": "lessons/level_14.json"
+    },
+    {
+      "id": "level_15",
+      "order": 15,
+      "title": "Editorial Speed Drills",
+      "path": "lessons/level_15.json"
+    },
+    {
+      "id": "level_16",
+      "order": 16,
+      "title": "Listening Dictation Flow",
+      "path": "lessons/level_16.json"
+    },
+    {
+      "id": "level_17",
+      "order": 17,
+      "title": "Technical Vocabulary",
+      "path": "lessons/level_17.json"
+    },
+    {
+      "id": "level_18",
+      "order": 18,
+      "title": "Code Syntax Sprint",
+      "path": "lessons/level_18.json"
+    },
+    {
+      "id": "level_19",
+      "order": 19,
+      "title": "Zero-Error Marathon",
+      "path": "lessons/level_19.json"
+    },
+    {
+      "id": "level_20",
+      "order": 20,
+      "title": "Grandmaster Blind Flow",
+      "path": "lessons/level_20.json"
     }
   ]
 }
