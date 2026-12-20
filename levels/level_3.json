@@ -44,12 +44,36 @@
         "word": "colour",
         "pronunciation": "kul-uh",
         "letters": [
-          { "character": "c", "letter_name": "C", "letter_sound": "kuh" },
-          { "character": "o", "letter_name": "O", "letter_sound": "uh" },
-          { "character": "l", "letter_name": "L", "letter_sound": "lll" },
-          { "character": "o", "letter_name": "O", "letter_sound": "uh" },
-          { "character": "u", "letter_name": "U", "letter_sound": "uh" },
-          { "character": "r", "letter_name": "R", "letter_sound": "rrr" }
+          {
+            "character": "c",
+            "letter_name": "C",
+            "letter_sound": "kuh"
+          },
+          {
+            "character": "o",
+            "letter_name": "O",
+            "letter_sound": "uh"
+          },
+          {
+            "character": "l",
+            "letter_name": "L",
+            "letter_sound": "lll"
+          },
+          {
+            "character": "o",
+            "letter_name": "O",
+            "letter_sound": "uh"
+          },
+          {
+            "character": "u",
+            "letter_name": "U",
+            "letter_sound": "uh"
+          },
+          {
+            "character": "r",
+            "letter_name": "R",
+            "letter_sound": "rrr"
+          }
         ]
       },
       {
@@ -57,14 +81,46 @@
         "word": "practise",
         "pronunciation": "prak-tis",
         "letters": [
-          { "character": "p", "letter_name": "P", "letter_sound": "puh" },
-          { "character": "r", "letter_name": "R", "letter_sound": "rrr" },
-          { "character": "a", "letter_name": "A", "letter_sound": "aaa" },
-          { "character": "c", "letter_name": "C", "letter_sound": "kuh" },
-          { "character": "t", "letter_name": "T", "letter_sound": "tuh" },
-          { "character": "i", "letter_name": "I", "letter_sound": "ih" },
-          { "character": "s", "letter_name": "S", "letter_sound": "sss" },
-          { "character": "e", "letter_name": "E", "letter_sound": "eh" }
+          {
+            "character": "p",
+            "letter_name": "P",
+            "letter_sound": "puh"
+          },
+          {
+            "character": "r",
+            "letter_name": "R",
+            "letter_sound": "rrr"
+          },
+          {
+            "character": "a",
+            "letter_name": "A",
+            "letter_sound": "aaa"
+          },
+          {
+            "character": "c",
+            "letter_name": "C",
+            "letter_sound": "kuh"
+          },
+          {
+            "character": "t",
+            "letter_name": "T",
+            "letter_sound": "tuh"
+          },
+          {
+            "character": "i",
+            "letter_name": "I",
+            "letter_sound": "ih"
+          },
+          {
+            "character": "s",
+            "letter_name": "S",
+            "letter_sound": "sss"
+          },
+          {
+            "character": "e",
+            "letter_name": "E",
+            "letter_sound": "eh"
+          }
         ]
       },
       {
@@ -72,14 +128,46 @@
         "word": "shortcut",
         "pronunciation": "short-kut",
         "letters": [
-          { "character": "s", "letter_name": "S", "letter_sound": "sss" },
-          { "character": "h", "letter_name": "H", "letter_sound": "huh" },
-          { "character": "o", "letter_name": "O", "letter_sound": "or" },
-          { "character": "r", "letter_name": "R", "letter_sound": "rrr" },
-          { "character": "t", "letter_name": "T", "letter_sound": "tuh" },
-          { "character": "c", "letter_name": "C", "letter_sound": "kuh" },
-          { "character": "u", "letter_name": "U", "letter_sound": "uh" },
-          { "character": "t", "letter_name": "T", "letter_sound": "tuh" }
+          {
+            "character": "s",
+            "letter_name": "S",
+            "letter_sound": "sss"
+          },
+          {
+            "character": "h",
+            "letter_name": "H",
+            "letter_sound": "huh"
+          },
+          {
+            "character": "o",
+            "letter_name": "O",
+            "letter_sound": "or"
+          },
+          {
+            "character": "r",
+            "letter_name": "R",
+            "letter_sound": "rrr"
+          },
+          {
+            "character": "t",
+            "letter_name": "T",
+            "letter_sound": "tuh"
+          },
+          {
+            "character": "c",
+            "letter_name": "C",
+            "letter_sound": "kuh"
+          },
+          {
+            "character": "u",
+            "letter_name": "U",
+            "letter_sound": "uh"
+          },
+          {
+            "character": "t",
+            "letter_name": "T",
+            "letter_sound": "tuh"
+          }
         ]
       }
     ]
@@ -87,9 +175,18 @@
   "finger": {
     "mode_level": 3,
     "training_mode": "THREE_ROW",
-    "row_sequence": ["HOME", "TOP", "BOTTOM"],
+    "row_sequence": [
+      "HOME",
+      "TOP",
+      "BOTTOM"
+    ],
     "show_hands": true,
     "show_finger_highlight": true,
-    "shortcuts": ["Ctrl+C", "Ctrl+X", "Ctrl+V", "Ctrl+Z"]
+    "shortcuts": [
+      "Ctrl+C",
+      "Ctrl+X",
+      "Ctrl+V",
+      "Ctrl+Z"
+    ]
   }
 }
