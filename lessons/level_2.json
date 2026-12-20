@@ -1,0 +1,102 @@
+{
+  "id": "level_2",
+  "title": "Top Row & Rhythm",
+  "items": {
+    "eye_paragraph": "Reaching up to the top row should feel like a brief stretch, not a leap. Keep your anchor fingers hovering lightly while Q, W, E, R, T, Y, U, I, O, and P flow in steady waves. After every word, glide smoothly back toward the center row.",
+    "eye_lines": [
+      "Fresh air pours through the open window every morning.",
+      "Writers craft clear stories with patient daily rhythm.",
+      "Proper posture protects your hands during longer pages.",
+      "Quiet typing flow emerges when hesitation fades away."
+    ],
+    "eye_words_short": [
+      "port", "wire", "quit", "type", "your", "pour", "tier", "pier",
+      "rope", "ripe", "trio", "euro", "wore", "tore", "core", "more",
+      "work", "fork", "york", "true", "tree", "free", "reef", "peer"
+    ],
+    "eye_words_long": [
+      "quarter", "twitter", "pottery", "wrapper", "toupper", "require", "request", "pointer",
+      "trooper", "plotter", "output", "purity", "equity", "poetry", "worthy", "report",
+      "export", "import", "retort", "writer", "winter", "spirit", "thirty", "pretty",
+      "proper", "protest", "support", "territory", "priority", "portrait", "power", "tower"
+    ],
+    "sound_words": [
+      "wire", "type", "port", "quit", "true", "tree", "rope", "work",
+      "rhythm", "writer", "poetry", "report", "pretty", "winter", "proper", "tower",
+      "power", "spirit", "quiet", "outer", "upper", "route", "earth", "other"
+    ],
+    "sound_sentences": [
+      "Stretch upward cleanly to tap the top row letters.",
+      "Every balanced sentence flows like gentle music.",
+      "Writers type faster when they trust their rhythm.",
+      "Keep your palms floating clear of the table edge.",
+      "Your upper reach grows accurate with calm repeats.",
+      "Group common vowel pairs into one smooth gesture.",
+      "Let punctuation finish each thought without pausing.",
+      "Clear eyes read slightly ahead of your fingertips.",
+      "A steady tempo prevents frantic backspace cycles.",
+      "Reward accurate lines with a relaxed shoulder drop.",
+      "Practice pairing top row vowels with home consonants.",
+      "Today's steady effort builds tomorrow's fluent speed."
+    ],
+    "sound_paragraph": "Moving between the home row and the top row unlocks thousands of everyday English words. Let your fingers rise smoothly, tap without pounding, and glide back home between syllables so your hands always know where they stand.",
+    "sound_paragraphs": [
+      "Reading two words ahead lets your brain prepare the next hand motion early. Instead of stopping after each letter, you begin to type whole rhythmic patterns.",
+      "Notice how common endings like er, or, and ing pull your fingers into natural rolling waves across the top row. Lean into that easy momentum without rushing.",
+      "Whenever you stumble on an awkward combination, slow down slightly for three clean repeats. Precision resets the pattern cleanly in your muscle memory."
+    ],
+    "pencil_paragraph": "Fluent typing connects smooth upward reaches with effortless returns home. When your eyes scan comfortably ahead, common letter pairs blend into steady musical rhythm across the entire top row.",
+    "pencil_paragraphs": [
+      "The top row carries every vowel except A, making it the heart of fluent English typing. Mastering those ten letters transforms hesitation into lively flow.",
+      "Relaxed fingers travel shorter distances than tense ones. Lift just enough to clear the neighboring keycap, tap crisply, and let the spring carry your fingertip back.",
+      "Rhythm thrives on predictability. Settle into an even pace you can maintain for five straight minutes without making careless slips."
+    ],
+    "pencil_book": {
+      "title": "Rhythm of the Upper Keys",
+      "paragraphs": [
+        "Words come alive when vowels glide smoothly between steady consonants. Think of the top row as a bridge connecting crisp home-row beats.",
+        "Speed rarely comes from moving frantically. True speed appears when every unnecessary pause quietly disappears between syllables.",
+        "Read the phrase once, picture its cadence, and allow your fingers to trace the shape of the sentence across the board."
+      ]
+    },
+    "pencil_books": [
+      {
+        "title": "Rolling Vowels",
+        "paragraphs": [
+          "Pairs like ou, ei, and io teach your right hand graceful coordination. Repeat them gently until both fingers move as a team.",
+          "Smooth transitions remove fatigue during long essays and study notes."
+        ]
+      },
+      {
+        "title": "Looking Ahead",
+        "paragraphs": [
+          "Keep your gaze resting just past your current letter. Early awareness keeps every line calm, even when the words lengthen.",
+          "Trust steady rhythm over sudden bursts of effort."
+        ]
+      }
+    ],
+    "finger_row_patterns": {
+      "home_row": ["aj sk dl f;", "gfhj dks;", "laks djfh", "asdfg hjkl;"],
+      "top_row": ["qwe rty uio p", "poi uyt rew q", "tyui rtyu op", "wert yuio qp"],
+      "bottom_row": ["zxc vbn m,.", ".,m nbv cxz", "bnm vcx z/.", "xcv bnm ,./"]
+    },
+    "finger_full_keyboard": [
+      "1234567890-=",
+      "qwertyuiop[]",
+      "asdfghjkl;'",
+      "zxcvbnm,./"
+    ],
+    "finger_windows_common": [
+      "Ctrl+T", "Ctrl+W", "Ctrl+R", "Ctrl+L", "Ctrl+D",
+      "Ctrl+B", "Ctrl+I", "Ctrl+U", "Ctrl+K", "Ctrl+H"
+    ],
+    "finger_developer_patterns": [
+      "for (i in 0..9) {}",
+      "val user = fetchUser()",
+      "items.filter { it.ok }",
+      "mapOf(\"a\" to 1, \"b\" to 2)",
+      "fun greet(name: String)",
+      "when (x) { else -> 0 }"
+    ]
+  }
+}
