@@ -21,9 +21,19 @@
       "locale": "en-US",
       "target_wpm": 18,
       "target_accuracy": 92,
-      "unlock_rule": { "type": "ALWAYS_OPEN" },
-      "map": { "region": "Village Meadow", "segment": 1 },
-      "mode_config": { "eye": true, "pencil": true, "sound": true, "finger": true },
+      "unlock_rule": {
+        "type": "ALWAYS_OPEN"
+      },
+      "map": {
+        "region": "Village Meadow",
+        "segment": 1
+      },
+      "mode_config": {
+        "eye": true,
+        "pencil": true,
+        "sound": true,
+        "finger": true
+      },
       "data_url": "levels/level_1.json"
     },
     {
@@ -36,9 +46,20 @@
       "locale": "en-US",
       "target_wpm": 26,
       "target_accuracy": 94,
-      "unlock_rule": { "type": "LEVEL_COMPLETED", "requires_level_id": "level_1" },
-      "map": { "region": "Hillside Road", "segment": 2 },
-      "mode_config": { "eye": true, "pencil": true, "sound": true, "finger": true },
+      "unlock_rule": {
+        "type": "LEVEL_COMPLETED",
+        "requires_level_id": "level_1"
+      },
+      "map": {
+        "region": "Hillside Road",
+        "segment": 2
+      },
+      "mode_config": {
+        "eye": true,
+        "pencil": true,
+        "sound": true,
+        "finger": true
+      },
       "data_url": "levels/level_2.json"
     },
     {
@@ -51,9 +72,20 @@
       "locale": "en-GB",
       "target_wpm": 36,
       "target_accuracy": 96,
-      "unlock_rule": { "type": "LEVEL_COMPLETED", "requires_level_id": "level_2" },
-      "map": { "region": "Harbor Bridge", "segment": 3 },
-      "mode_config": { "eye": true, "pencil": true, "sound": true, "finger": true },
+      "unlock_rule": {
+        "type": "LEVEL_COMPLETED",
+        "requires_level_id": "level_2"
+      },
+      "map": {
+        "region": "Harbor Bridge",
+        "segment": 3
+      },
+      "mode_config": {
+        "eye": true,
+        "pencil": true,
+        "sound": true,
+        "finger": true
+      },
       "data_url": "levels/level_3.json"
     },
     {
@@ -66,9 +98,20 @@
       "locale": "en-US",
       "target_wpm": 48,
       "target_accuracy": 98,
-      "unlock_rule": { "type": "LEVEL_COMPLETED", "requires_level_id": "level_3" },
-      "map": { "region": "City Skyline", "segment": 4 },
-      "mode_config": { "eye": true, "pencil": true, "sound": true, "finger": true },
+      "unlock_rule": {
+        "type": "LEVEL_COMPLETED",
+        "requires_level_id": "level_3"
+      },
+      "map": {
+        "region": "City Skyline",
+        "segment": 4
+      },
+      "mode_config": {
+        "eye": true,
+        "pencil": true,
+        "sound": true,
+        "finger": true
+      },
       "data_url": "levels/level_4.json"
     }
   ],
@@ -76,37 +119,117 @@
     "eye": {
       "label": "Eye",
       "levels": [
-        { "level": 1, "title": "Static Paragraph", "behavior": "Arrow Up/Down scroll with open live feedback tile", "data_url": "levels/level_1.json" },
-        { "level": 2, "title": "Line-by-Line Focus", "behavior": "Active single line with clean auto-advance", "data_url": "levels/level_2.json" },
-        { "level": 3, "title": "Timed Fixed Target", "behavior": "Steady pace rhythm with 0m-60m loop ruler", "data_url": "levels/level_3.json" },
-        { "level": 4, "title": "Pro Open Paragraph", "behavior": "Full-canvas blind speed and accuracy flow", "data_url": "levels/level_4.json" }
+        {
+          "level": 1,
+          "title": "Static Paragraph",
+          "behavior": "Arrow Up/Down scroll with live Green/Red character diff",
+          "data_url": "levels/level_1.json"
+        },
+        {
+          "level": 2,
+          "title": "Line-by-Line Focus",
+          "behavior": "Single centered active line with live diff and auto-advance",
+          "data_url": "levels/level_2.json"
+        },
+        {
+          "level": 3,
+          "title": "Timed Moving Target",
+          "behavior": "Each target spawns at a distinct canvas position on a fixed timer",
+          "data_url": "levels/level_3.json"
+        },
+        {
+          "level": 4,
+          "title": "Dynamic Timed Target",
+          "behavior": "Active target hops across random canvas spots while countdown ticks",
+          "data_url": "levels/level_4.json"
+        }
       ]
     },
     "finger": {
       "label": "Finger",
       "levels": [
-        { "level": 1, "title": "Visual US Guide", "behavior": "Single row or 3-row with visible hands & labels", "data_url": "levels/level_1.json" },
-        { "level": 2, "title": "Zone & Reach Map", "behavior": "Finger-to-key reach zones across all three rows", "data_url": "levels/level_2.json" },
-        { "level": 3, "title": "Shortcut Pairs", "behavior": "Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+Z dashed ring drills", "data_url": "levels/level_3.json" },
-        { "level": 4, "title": "Pro Blind Chains", "behavior": "Hidden key labels with muscle-memory prompts", "data_url": "levels/level_4.json" }
+        {
+          "level": 1,
+          "title": "Visual US Guide",
+          "behavior": "3-row ANSI QWERTY with visible hands and live key highlight",
+          "data_url": "levels/level_1.json"
+        },
+        {
+          "level": 2,
+          "title": "Zone & Reach Map",
+          "behavior": "Finger-to-key reach zones across all three rows with hands",
+          "data_url": "levels/level_2.json"
+        },
+        {
+          "level": 3,
+          "title": "Shortcut Pairs",
+          "behavior": "Fullscreen Ctrl+C, Ctrl+X, Ctrl+V, Ctrl+Z dashed ring drills",
+          "data_url": "levels/level_3.json"
+        },
+        {
+          "level": 4,
+          "title": "Pro Blind Chains",
+          "behavior": "Fullscreen blind keycaps with F/J homing dots only",
+          "data_url": "levels/level_4.json"
+        }
       ]
     },
     "pencil": {
       "label": "Pencil",
       "levels": [
-        { "level": 1, "title": "Key Words Note", "behavior": "Short phrase copied on paper then typed blind", "data_url": "levels/level_1.json" },
-        { "level": 2, "title": "Clean Paragraph", "behavior": "Full sentence transcription with Ctrl+O -> K check", "data_url": "levels/level_2.json" },
-        { "level": 3, "title": "Structured Note", "behavior": "Two-line structured memo with punctuation check", "data_url": "levels/level_3.json" },
-        { "level": 4, "title": "Formal Draft", "behavior": "Multi-sentence precision blind verification", "data_url": "levels/level_4.json" }
+        {
+          "level": 1,
+          "title": "Note to Keyboard",
+          "behavior": "Read note, press Ctrl+V to write blind, Ctrl+S to verify inline",
+          "data_url": "levels/level_1.json"
+        },
+        {
+          "level": 2,
+          "title": "Reserved Blank",
+          "behavior": "Reserved blank canvas for future drill design",
+          "data_url": "levels/level_2.json"
+        },
+        {
+          "level": 3,
+          "title": "Reserved Blank",
+          "behavior": "Reserved blank canvas for future drill design",
+          "data_url": "levels/level_3.json"
+        },
+        {
+          "level": 4,
+          "title": "Reserved Blank",
+          "behavior": "Reserved blank canvas for future drill design",
+          "data_url": "levels/level_4.json"
+        }
       ]
     },
     "sound": {
       "label": "Sound",
       "levels": [
-        { "level": 1, "title": "Echo Spelling", "behavior": "WORD_LETTER_WORD slow pace with separated letter name & sound", "data_url": "levels/level_1.json" },
-        { "level": 2, "title": "Chunked Listen", "behavior": "Short word groups at calm 0.90x speech rate", "data_url": "levels/level_2.json" },
-        { "level": 3, "title": "Speed Drift", "behavior": "Adaptive pace 0.95x to 1.15x with UK/US voice", "data_url": "levels/level_3.json" },
-        { "level": 4, "title": "Blind Recall", "behavior": "Listen once and transcribe cleanly with minimal replay", "data_url": "levels/level_4.json" }
+        {
+          "level": 1,
+          "title": "Echo Spelling",
+          "behavior": "WORD_LETTER_WORD slow pace with separated letter name & sound",
+          "data_url": "levels/level_1.json"
+        },
+        {
+          "level": 2,
+          "title": "Chunked Listen",
+          "behavior": "Short word groups at calm 0.90x speech rate",
+          "data_url": "levels/level_2.json"
+        },
+        {
+          "level": 3,
+          "title": "Speed Drift",
+          "behavior": "Adaptive pace 0.95x to 1.15x with UK/US voice",
+          "data_url": "levels/level_3.json"
+        },
+        {
+          "level": 4,
+          "title": "Blind Recall",
+          "behavior": "Listen once and transcribe cleanly with minimal replay",
+          "data_url": "levels/level_4.json"
+        }
       ]
     }
   }
